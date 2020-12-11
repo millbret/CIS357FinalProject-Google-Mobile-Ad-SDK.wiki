@@ -9,13 +9,10 @@ In this tutorial we will be using Android Studio as our IDE of choice. You will 
 Most of this tutorial will follow along how the google developer page shows how to do it however there will be some differences in how code is implemented due to how we implemented our conversion calculator app. All code that is needed in the tutorial will be provided as they come up in the step-by-step.
 
 ## **Step-By-Step Instructions**
-The first thing we will need to do is make sure that `google()` is referenced. This step should be done already and if you enter your `build.gradle` file at the project level you should see something like this inside of it 
-
-
-`allprojects {`
-    `repositories {`
-        `google()`
-        `jcenter()`
-    `}`
-`}`
-
+The first thing we will need to do is make sure that `google()` is referenced. This step should be done already and if you enter your `build.gradle` file at the project level you should see something like this inside of it
+`    allprojects {
+    repositories {
+        google()
+        jcenter()
+    }
+}    `
