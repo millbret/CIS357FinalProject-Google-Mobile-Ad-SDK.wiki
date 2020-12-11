@@ -25,4 +25,13 @@ allprojects {
 ```
 Next we need to open the app-level `build.gradle` and add in this implementation under the dependencies `implementation 'com.google.android.gms:play-services-ads:19.6.0'` Afterwards don't forget to perform a Gradle Sync for the project. Android Studio should pop up with the option at the top of the window that has your gradle code.
 
-Next we need to go to our `Android Manifest.xml` file. 
+Next we need to go to our `Android Manifest.xml` file. In this file we need to add a new meta-data tag as follows:
+
+```
+ <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713"/>
+```
+The `android:value` used here can be replaced with your own admob app ID if you have one. The one used in this tutorial is a sample one given by Google to allow testing of ads inside apps rather than use real ads.
+Your Code inside your `Android Manifest.xml` file should look something like this now:
+![Manifest File](https://ibb.co/S76QK7Y)
