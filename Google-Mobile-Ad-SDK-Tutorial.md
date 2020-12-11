@@ -81,7 +81,8 @@ After that we will need to enter our `ConversionApp` code and change our class f
 
 ## **Conclusion**
 
-As you can see it is not too much work to implement a simple banner ad into our conversion calculator app. 
+As you can see it is not too much work to implement a simple banner ad into our conversion calculator app. It is also possible to implement ads with Firebase. This would allow the app maker to see some more more metrics related to their users and who click on the ads and this can give further information if you use Google Analytics.
+In addition to this implementation of the banner ad I also took some time to implement an Interstitial Ad that can be found either through this [link](https://github.com/millbret/CIS357FinalProject/tree/Interstitial) or in the branch of the repository called "Interstitial". In this version of the ad I have it set so that every other time the user clicks on the calculate button it will load an ad.
 
 ### Alternative Implementation
 
@@ -100,7 +101,7 @@ If you would like to learn more about the Google Ads SDK you can click these lin
 
 [Banner Ad Tutorial](https://developers.google.com/admob/android/banner#kotlin_3)
 
-[Interstital Ads (Pop up Ads)](https://developers.google.com/admob/android/interstitial)
+[Interstitial Ads (Pop up Ads)](https://developers.google.com/admob/android/interstitial)
 
 [Native Ads](https://developers.google.com/admob/android/native/start)
 
