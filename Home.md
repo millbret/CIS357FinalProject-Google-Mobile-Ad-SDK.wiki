@@ -5,4 +5,4 @@ I took the time to learn about the Google Mobile Ad SDK and how to implement ads
 ![Example of App Running](https://i.imgur.com/vrt0fjU.png)
 
 ## **Getting Started**
-In this tutorial we will be using Android Studio as our IDE of choice. You will also need to have the final code for your conversion calculator app from HW9. If you did not complete that HW assignment or want to make sure that yours is as close to mine as possible I have included a branch in the repository titled: Base-Code
+In this tutorial we will be using Android Studio as our IDE of choice. You will also need to have the final code for your conversion calculator app from HW9. If you did not complete that HW assignment or want to make sure that yours is as close to mine as possible I have included a branch in the repository titled: Base-Code that you can access by [clicking this link](https://github.com/millbret/CIS357FinalProject/tree/base-code).
