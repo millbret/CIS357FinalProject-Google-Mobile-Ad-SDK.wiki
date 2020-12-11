@@ -13,9 +13,11 @@ The first thing we will need to do is make sure that `google()` is referenced. T
 
 `
 allprojects {
+
     repositories {
         google()
         jcenter()
     }
+
 }
 `
