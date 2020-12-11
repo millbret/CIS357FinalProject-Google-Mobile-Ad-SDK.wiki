@@ -5,3 +5,4 @@
 ### [Working with the Banner Ad](https://github.com/millbret/CIS357FinalProject/wiki#working-with-the-banner-ad)
 ### [Enabling Multidex](https://github.com/millbret/CIS357FinalProject/wiki#enabling-multidex)
 ## [Conclusion](https://github.com/millbret/CIS357FinalProject/wiki#conclusion)
+### [Alternative Implementation](https://github.com/millbret/CIS357FinalProject/wiki#alternative-implementation)
