@@ -95,7 +95,11 @@ Iniitialize the SDK inside our `NavigationActivity` file inside the `onCreate()`
 If you would like to learn more about the Google Ads SDK you can click these links below:
 
 [SDK Tutorial](https://developers.google.com/admob/android/quick-start#kotlin)
+
 [Banner Ad Tutorial](https://developers.google.com/admob/android/banner#kotlin_3)
+
 [Interstital Ads (Pop up Ads)](https://developers.google.com/admob/android/interstitial)
+
 [Native Ads](https://developers.google.com/admob/android/native/start)
+
 [Rewarded Ads](https://developers.google.com/admob/android/rewarded-video)
