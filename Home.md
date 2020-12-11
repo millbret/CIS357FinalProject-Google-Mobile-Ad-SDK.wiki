@@ -83,8 +83,11 @@ After that we will need to enter our `ConversionApp` code and change our class f
 
 ## **Conclusion**
 
-As you can see it is not too much work to implement a simple banner ad into our conversion calculator app. If you wanted to include the ad on every page of our app an alternative way of how to do it is as follows:
+As you can see it is not too much work to implement a simple banner ad into our conversion calculator app. 
 
+### Alternative Implementation
+
+If you wanted to include the ad on every page of our app an alternative way of how to do it is as follows:
 Iniitialize the SDK inside our `NavigationActivity` file inside the `onCreate()` function when doing it here however edit the initialization so it looks like this instead: `MobileAds.initialize(this) {}`. Insert all the code we used inside our `fragment_main.xml` instead into our `activity_navigation.xml` file editing the constraints however you like. Finally insert `lateinit var mAdView : AdView` inside the `NavigationActivity` and the following code beneath the initialization of the SDK and you should see the ad on every screen for the app, though depending on how you have the constraints it may block part of the app.
 ```
         mAdView = findViewById(R.id.adView)
@@ -92,6 +95,7 @@ Iniitialize the SDK inside our `NavigationActivity` file inside the `onCreate()`
         mAdView.loadAd(adRequest)
 ```
 
+### Helpful Links
 If you would like to learn more about the Google Ads SDK you can click these links below:
 
 [SDK Tutorial](https://developers.google.com/admob/android/quick-start#kotlin)
