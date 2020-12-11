@@ -10,10 +10,11 @@ Most of this tutorial will follow along how the google developer page shows how 
 
 ## **Step-By-Step Instructions**
 The first thing we will need to do is make sure that `google()` is referenced. This step should be done already and if you enter your `build.gradle` file at the project level you should see something like this inside of it
-`    
+```    
 allprojects {
     repositories {
         google()
         jcenter()
     }
-}    `
+}    
+```
