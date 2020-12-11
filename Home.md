@@ -5,6 +5,8 @@ I took the time to learn about the Google Mobile Ad SDK and how to implement ads
 ![Example of App Running](https://i.imgur.com/vrt0fjU.png)
 
 ## **Getting Started**
+
+### **Getting the SDK Ready**
 In this tutorial we will be using Android Studio as our IDE of choice. You will also need to have the final code for your conversion calculator app from HW9. If you did not complete that HW assignment or want to make sure that yours is as close to mine as possible I have included a branch in the repository titled: Base-Code that you can access by [clicking this link](https://github.com/millbret/CIS357FinalProject/tree/base-code) or going into the repository and changing branches.
 Most of this tutorial will follow along how the google developer page shows how to do it however there will be some differences in how code is implemented due to how we implemented our conversion calculator app. All code that is needed in the tutorial will be provided as they come up in the step-by-step.
 
@@ -18,4 +20,5 @@ allprojects {
     }
 }    
 ```
-Next we need to open the app-level `build.gradle` and add in this to the implementation `implementation 'com.google.android.gms:play-services-ads:19.6.0'`
+Next we need to open the app-level `build.gradle` and add in this implementation under the dependencies `implementation 'com.google.android.gms:play-services-ads:19.6.0'` Afterwards don't forget to perform a Gradle Sync for the project. Android Studio should pop up with the option at the top of the window that has your gradle code.
+
