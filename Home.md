@@ -33,5 +33,11 @@ Next we need to go to our `Android Manifest.xml` file. In this file we need to a
             android:value="ca-app-pub-3940256099942544~3347511713"/>
 ```
 The `android:value` used here can be replaced with your own admob app ID if you have one. The one used in this tutorial is a sample one given by Google to allow testing of ads inside apps rather than use real ads.
-Your Code inside your `Android Manifest.xml` file should look something like this now:
-![Manifest File](https://ibb.co/S76QK7Y)
+
+Next we need to initialize the SDK. Normally you would do this inside of our Main Activity however we just want to put our ads on the calculator screen.
+
+
+### **Enabling Multidex**
+We are going to run into a problem with our code. Our app and its libraries will exceed the maximum allowed methods inside of its Dalvik Executable (DEX) file. This is a problem for our app because of the version we are running it on. Our app runs on a version prior to Android 5.0 so it does not natively have access to multidexing which is used to get around this limit so we will need to implement it ourselves.
+
+The first thing we need to do is implement multidexing into our app-level 'build.gradle' file. Take this code and insert it inside our dependencies same as we did for the ad SDK: `implementation 'com.android.support:multidex:1.0.3'`
