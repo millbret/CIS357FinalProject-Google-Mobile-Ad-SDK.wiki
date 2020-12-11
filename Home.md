@@ -12,7 +12,7 @@ Most of this tutorial will follow along how the google developer page shows how 
 
 ## **Step-By-Step Instructions**
 
-### **Getting the SDK Ready**
+### **Importing and Initializing the SDK**
 
 The first thing we will need to do is make sure that `google()` is referenced. This step should be done already and if you enter your `build.gradle` file at the project-level you should see something like this inside of it:
 ```    
@@ -25,3 +25,4 @@ allprojects {
 ```
 Next we need to open the app-level `build.gradle` and add in this implementation under the dependencies `implementation 'com.google.android.gms:play-services-ads:19.6.0'` Afterwards don't forget to perform a Gradle Sync for the project. Android Studio should pop up with the option at the top of the window that has your gradle code.
 
+Next we need to go to our `Android Manifest.xml` file. 
