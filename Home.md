@@ -40,4 +40,10 @@ Next we need to initialize the SDK. Normally you would do this inside of our Mai
 ### **Enabling Multidex**
 We are going to run into a problem with our code. Our app and its libraries will exceed the maximum allowed methods inside of its Dalvik Executable (DEX) file. This is a problem for our app because of the version we are running it on. Our app runs on a version prior to Android 5.0 so it does not natively have access to multidexing which is used to get around this limit so we will need to implement it ourselves.
 
-The first thing we need to do is implement multidexing into our app-level 'build.gradle' file. Take this code and insert it inside our dependencies same as we did for the ad SDK: `implementation 'com.android.support:multidex:1.0.3'`
+The first thing we need to do is implement multidexing into our app-level 'build.gradle' file. Take this code and insert it inside our dependencies same as we did for the ad SDK: `implementation 'com.android.support:multidex:1.0.3'` Also inside of the app Gradle we will need to include this line of text inside the `defaultConfig`: `multiDexEnabled true` We will again need to perform a Gradle Sync.
+
+After that we will need to enter our `ConversionApp` code and change our class from `class ConversionApp : Application()` to `class ConversionApp : MultiDexApplication()` this should prompt you to import the appropriate library into the class to allow this to work. That should be it for this fix
+
+### **Working with the Banner Ad**
+
+
