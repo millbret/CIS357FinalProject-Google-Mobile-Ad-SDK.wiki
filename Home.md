@@ -34,10 +34,11 @@ Next we need to go to our `Android Manifest.xml` file. In this file we need to a
 ```
 The `android:value` used here can be replaced with your own admob app ID if you have one. The one used in this tutorial is a sample one given by Google to allow testing of ads inside apps rather than use real ads.
 
-Next we need to initialize the SDK. Normally you would do this inside of our Main Activity however we just want to put our ads on the calculator screen.
+Next we need to initialize the SDK. Normally you would do this inside of our Main Activity however we just want to put our ads on just the calculator screen so instead we will enter our `MainFragment` and inside our `onCreateView()` function we want to paste this code: `MobileAds.initialize(getContext()){}`
 
 ### **Working with the Banner Ad**
 
+Next we have to make our ad show up on inside the app. First thing we need to do is open up our `fragment_main.xml` file and enter the code display for the file and enter this set of 
 
 
 ### **Enabling Multidex**
