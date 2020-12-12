@@ -82,9 +82,8 @@ After that we will need to enter our `ConversionApp` code and change our class f
 ## **Conclusion**
 
 As you can see it is not too much work to implement a simple banner ad into our conversion calculator app. It is also possible to implement ads with Firebase. This would allow the app maker to see some more more metrics related to their users and who click on the ads and this can give further information if you use Google Analytics.
-In addition to this implementation of the banner ad I also took some time to implement an Interstitial Ad that can be found either through this [link](https://github.com/millbret/CIS357FinalProject/tree/Interstitial) or in the branch of the repository called "Interstitial". In this version of the ad I have it set so that every other time the user clicks on the calculate button it will load an ad.
 
-### Alternative Implementation
+### Alternative Implementation of a Banner Ad
 
 If you wanted to include the ad on every page of our app an alternative way of how to do it is as follows:
 Iniitialize the SDK inside our `NavigationActivity` file inside the `onCreate()` function when doing it here however edit the initialization so it looks like this instead: `MobileAds.initialize(this) {}`. Insert all the code we used inside our `fragment_main.xml` instead into our `activity_navigation.xml` file editing the constraints however you like. Finally insert `lateinit var mAdView : AdView` inside the `NavigationActivity` and the following code beneath the initialization of the SDK and you should see the ad on every screen for the app, though depending on how you have the constraints it may block part of the app.
@@ -93,6 +92,63 @@ Iniitialize the SDK inside our `NavigationActivity` file inside the `onCreate()`
         val adRequest = AdRequest.Builder().build()
         mAdView.loadAd(adRequest)
 ```
+
+### Interstitial Ad Implementation
+
+In addition to this implementation of the banner ad I also took some time to implement an Interstitial Ad that can be found either through this [link](https://github.com/millbret/CIS357FinalProject/tree/Interstitial) or in the branch of the repository called "Interstitial". In this version of the ad I have it set so that every other time the user clicks on the calculate button it will load an ad.
+
+The steps leading up to the Interstitial Ad specific parts are the same as the banner except we will not initialize the SDK inside of `MainFragment`. So follow the original tutorial with the exception of the last paragraph in the **Importing and Initializing the SDK** and the **Working with the Banner Ad** section. This includes following the **Enabling Multidex** as that is required for this tutorial too.
+
+After you have caught up with that go to the `MainFragment` file and add in `private lateinit var mInterstitialAd: InterstitialAd` inside the `MainFragment` class so it looks something like this:
+
+```
+class MainFragment : Fragment() {
+
+    lateinit var viewModel: CalculatorDataViewModel
+    private lateinit var mInterstitialAd: InterstitialAd
+... //rest of the code
+```
+
+After that we will need to go inside the `onCreatView()` function and add these lines of code to create the ad object and to load the ad:
+
+```
+mInterstitialAd = InterstitialAd(getContext())
+        mInterstitialAd.adUnitId = "ca-app-pub-3940256099942544/1033173712"
+        mInterstitialAd.loadAd(AdRequest.Builder().build())
+```
+
+The resulting code should look something like this:
+
+```
+override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View? {
+        mInterstitialAd = InterstitialAd(getContext())
+        mInterstitialAd.adUnitId = "ca-app-pub-3940256099942544/1033173712"
+        mInterstitialAd.loadAd(AdRequest.Builder().build())
+        setHasOptionsMenu(true)
+        return inflater.inflate(R.layout.fragment_main, container, false);
+    }
+```
+
+Lastly we want to make the ad appear when the user clicks on the calculate button it will pop up. We will make it so that the user only sees the ad every other time they click on the calculate button using this code inside our calculate button listener. It should look like this with the bolded section being what we added to it:
+
+```
+button_calc.setOnClickListener {
+            **if (mInterstitialAd.isLoaded) {**
+                **mInterstitialAd.show()**
+            **} else {**
+                **mInterstitialAd.loadAd(AdRequest.Builder().build())**
+            **}**
+            doConversion()
+        }
+```
+
+When you are done with that your final app should behave something like this:
+
+![Interstitial Ad Gif](https://i.imgur.com/5Nd6MuB.gif)
 
 ### Helpful Links
 If you would like to learn more about the Google Ads SDK you can click these links below:
