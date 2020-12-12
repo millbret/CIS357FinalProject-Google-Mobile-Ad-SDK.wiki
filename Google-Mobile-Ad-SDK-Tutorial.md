@@ -150,7 +150,7 @@ When you are done with that your final app should behave something like this:
 
 ![Interstitial Ad Gif](https://i.imgur.com/5Nd6MuB.gif)
 
-### Helpful Links
+## Helpful Links
 If you would like to learn more about the Google Ads SDK you can click these links below:
 
 [SDK Tutorial](https://developers.google.com/admob/android/quick-start#kotlin)
