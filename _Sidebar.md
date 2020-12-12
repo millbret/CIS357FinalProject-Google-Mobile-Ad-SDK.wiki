@@ -6,4 +6,5 @@
 ### [Enabling Multidex](https://github.com/millbret/CIS357FinalProject/wiki#enabling-multidex)
 ## [Conclusion](https://github.com/millbret/CIS357FinalProject/wiki#conclusion)
 ### [Alternative Implementation of a Banner Ad](https://github.com/millbret/CIS357FinalProject-Google-Mobile-Ad-SDK/wiki/Google-Mobile-Ad-SDK-Tutorial#alternative-implementation-of-a-banner-ad)
+### [Interstitial Ad Implementation](https://github.com/millbret/CIS357FinalProject-Google-Mobile-Ad-SDK/wiki/Google-Mobile-Ad-SDK-Tutorial#interstitial-ad-implementation)
 ### [Helpful Links](https://github.com/millbret/CIS357FinalProject/wiki#helpful-links)
